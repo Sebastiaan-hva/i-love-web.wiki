@@ -304,5 +304,91 @@ Enable with a flag.
 Use of AI assistance. Debug with AI.
 
 Code suggestions in dev tools (AI).
-Ghost text within devtools
+Ghost text within devtools.
+
+Chrome dev tools MCP server/ playwright.
+mcp.json in vscode.
+Claude can do the same.
+Faster testing with AI.
+
+Automation with GitHub actions.
+
+
+## Ethan Gardner - the people side of web performance
+
+Soft skill gaps in engineers -
+How you say things matter.
+Don't say no. Say not right now.
+Think like a marketer.
+Marketing opens new doors. Performance keeps them open.
+Search for common ground. Be relatable.
+"If we can't measure it, how can we improve it?"
+
+Get to know you questions
+Has there ever been friction working with engineering in the past?
+What gets them excited?
+What are their interests and needs?
+
+
+Product completion 
+Make a report 
+What are the competitors?
+Web performance article leaderboard
+
+Imnediate outcomes
+Marketing became a teammate
+Secured a budget
+Executive buy in
+
+Current work vs challenges 
+What are their challenges?
+What are they working on?
+
+Go shopping for ideas
+
+When to dig deeper?
+Effectively loading ads without impacting performance.
+Slow ads are not unique. Ads cab cause hundreds of requests.
+
+Present a hypothesis.
+furthermore.co.uk/insights/hdd-canvas
+One ad partner can impact the others. Remove certain partners causing issues.
+Increase user engagement. No change in ad revenue.
+
+Acknowledge and differentiation 
+
+What users are saying about slow sites.
+"Unusable 🗑️" call for termination of employees or want the company to go out of business.
+
+Making numbers count (book).
+Quantative data into real examples.
+
+Be the interpreter.
+
+Explain the psychological effects of INP
+
+Use the same tactics that doctors/nurses use to explain graphs/data.
+
+Provide guidance. Document what makes a good third party vs a bad one.
+
+
+
+Self asses.
+
+How to create a team working agreement (article)
+How we work repo's. (JS repo example)
+
+Framing a disagreement as a question. Team inclusive language.
+Reflection.
+Communication most demanded soft skill.
+
+Prepare for common scenarios.
+What i do when i'm approached with a lighthouse test (article)
+Get to the point (book).
+Smart talk (book). How to say no. Working sith difficult people.
+
+Go make some allies.
+Deliver on soft skills.
+Find common ground.
+Prioritize high impact improvements.
 
