@@ -266,7 +266,10 @@ You have to deal with fixed sizes.
 
 Content-visibilty works better on and off screen
 
-
+How to optimize a website?
+quick sources - every img & svg should have contain:content; content-visibility:auto;
+every tile has a border:
+content-visibility:auto;
 
 
 
