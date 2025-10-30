@@ -132,6 +132,78 @@ soft nav should be faster than hard nav for you to use a SPA.
 
 You can't just do one test
 
+## Marcy Sutton Todd - A11Y & Performance
+Khan academy Senior Frontend Engineer (https://marcysutton.com/)
+
+### What
+broad spectrum of disabillities
+how quickly a website can be interactable and responds to user actions.
+Create digital space without barrieres to access.
+Worked on: https://www.deque.com/axe/axe-core/
+
+
+### Real world examples
+Skeleton loaders (states)
+i.e. homedepot
+Chrome A11Y inspector.
+A11Y tree.
+Screenreader announcement tested for loading. But the site loads too quickly most of the time.
+Aria-busy state. fails silently
+
+Device access in any location.
+Key WCAG mobile web success criteria.
+Test & Reflow. make sure your layout stays intact on bigger screen scales. you could design for zoomed in reflowed interfaces.
+
+Keystroke-level performance
+What if we measured performacne by the number of keyboard commands it took to complete a task on a website?
+Can keyboard users skip past repeated content? The world may never know.
+Are users focred through inactive widgets? i.e. dialog
+Can keyboard users operate interactive contrals at all?
+How discoverable are the keyboard shortcuts?
+Can screen reader users perform the same functions?
+
+netherlandsrails.com not tab-able
+use a Bypass block to skip the header. If a menu is closed tabbing across it shouldn't open it. The user should manually open it.
+
+Codepen has a keyboard trap you can't exit.
+Make links desernable. add information to them.
+
+### What can you quantify?
+lighthouse metrics. https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/
+Cypress acessibility tool (paid)
+Chrome/Firefox extensions.
+Number of seconds until a screen reader can read page content aloud.
+minimise expensive operations.
+use the browser deafult HTML elemetn and CSS.
+Incluse default ARIA and tabindex values in HTML rednered from the sever.
+Prioritize accessible actions in the critical rendering path.
+Accept the privacy concerns for tracking screen readers.
+Benefit from Event Coalescing for A11Y
+Try the navigation Timing API for measuring the DOM.
+
+Count number of heading or landmark violations.
+
+Is reduced-motion supported on your website. (opennews.org/articles/motion-sick)
+
+Number of minutes spent conducting inclusive user testing and processing takeaways.
+
+### Why
+Disabled people need access.
+to prevent acess debt.
+do you treat mobile the same way?
+It should start in the research and design process.
+It's EU law. (EAA)
+
+### Send off
+Have an impact and solve interesting engineering challenges:
+designing accessible affordances
+choosing the best html semantics
+keyboard mechanics
+a11y-supported aria scripting (https://www.a11yo.com/)
+creating safe alternatives to motion
+automated testing
+and so much more
+
 
 
 
