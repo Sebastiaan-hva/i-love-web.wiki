@@ -271,6 +271,14 @@ quick sources - every img & svg should have contain:content; content-visibility:
 every tile has a border:
 content-visibility:auto;
 
+## Ines Akram - fast, green, responsible
+W3G co-chair
 
+Demo:
+Constraint = Creativity 
+
+Website carbon checker tool
+
+https://www.w3.org/TR/web-sustainability-guidelines/
 
 
