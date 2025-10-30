@@ -205,6 +205,68 @@ automated testing
 and so much more
 
 
+## Michael Hladky Big Data, Zero JS: Cross-Browser Virtual scrolling (Contain & Content-visibility)
+CEO / GDE for Angular, MVP, Nx Champion (push-based.io)
+Using CSS to improve performance.
+
+contain:layout, paint, content, strict;
+
+content-visibilitity: auto;
+
+Drastic performance impact with latest CSS features.
+
+Browser render waterfall.
+
+Scripting introduces changes to DOM or styles.
+
+Recalculate Styles apply CSS to the related DOM.
+
+Layouting calculates the nodes dimensions.
+Hit test on UI interaction map to DOM nodes.
+
+Paint fills pixels on layers.
+Composite computes overlaps of the layers.
+
+render performance concepts.
+border-box reduces nodes to layout
+visible boundary limits paint area
+screen viewport skips recalc styles for offscreen nodes.
+
+CSS triggers
+Imame-geek.com/css-triggers
+
+Full page triggers
+Zoom-out test. test if there is a alot of layout changes.
+Built a test-setup to test individual things.
+
+Browsers has to adjust some boxes multiple times.
+
+performance impact of contain:layout;
+
+shield from outer layout. absolute nodes.
+contains inner layouting. contained nodes.
+how to only measure layout and not paint?
+Reduce the box size to 0.
+
+lab measurement.
+
+performance impact of contain: paint;
+cuts paint area at border-box. 
+
+contain:content & containt:strict (biggest performance impact)
+
+(image table)
+
+render performance concepts
+content-visibility is native check that can prevent loading from elements that are not on the screen.
+
+
+content-visibility:auto; promises to fix a lot of performance issue's.
+You have to deal with fixed sizes.
+
+Content-visibilty works better on and off screen
+
+
 
 
 
