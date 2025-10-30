@@ -282,3 +282,27 @@ Website carbon checker tool
 https://www.w3.org/TR/web-sustainability-guidelines/
 
 
+
+## Umar Hansa - modern performance workflows
+Diagnostics.
+Socialdemo
+Lesser known dev tools.
+LCP request discovery insights.
+Network dependency tree.
+Timespan in lighthouse. User journey testing. INP. INP breakdown.
+Challenges: repeatability, observability, continuity 
+Recorder panel.
+Performance panel recording.
+Puppeteer code GitHub actions.
+Site wide throttling.
+Individual request throttling (Canary). Throttle request url.
+font-display: swap;
+Some websites only display the problems while testing this way 
+Request conditions change priorities (relative).
+Enable with a flag.
+
+Use of AI assistance. Debug with AI.
+
+Code suggestions in dev tools (AI).
+Ghost text within devtools
+
