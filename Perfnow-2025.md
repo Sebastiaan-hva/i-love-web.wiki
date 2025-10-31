@@ -392,3 +392,30 @@ Deliver on soft skills.
 Find common ground.
 Prioritize high impact improvements.
 
+
+## Tim Kadlec (MC from day 1) - Stubborn Empathy
+Cloudflare
+
+talks about his 5 kids.
+Nate Koechley: Professional frontend engineering video.0
+The monoculture & the machine - everything is focused on a single browser.
+The localhost delusion is an extension of the same problem. 
+Safari does no progressive loading. blocks the entire page if css isn't loaded.
+Cross-browser testing is an act of user advocacy.
+Firefox shipped LCP last year and INP this year. and INP is coming to safari 229 preview built.
+
+P75 INP (desktop only)
+firefox slower than chrome.
+P75 LCP 
+chrome slower than firefox.
+telescope agent open source tool performance data from all browser.
+AI slop increases review time, bugs and unnecassary code.
+The machine operates on abstraction without acountability.
+We are the user's line of defense.
+Agentic web. (AI agent + web)
+Crawl-to-refer ratio.
+The death of the browser. (video)
+Uncompromising quality and the pursuit of delight.
+
+
+
