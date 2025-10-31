@@ -526,5 +526,30 @@ Container timing API
 
 https://developer.chrome.com/docs/web-platform/soft-navigations-experiment?hl=nl
 
-go measure
+go measure.
+
+
+## Nadia Makarevich - React rendering techniques. comparing initial load performance;
+Worked on Jira, react libraries.
+www.developerway.com (~40 articles)
+react server components (RSC)
+
+SPA ap, routes and data fetching.
+Basic SSR
+SSR + data feching
+Server components
+CSR -> SSR: cost & benefit
+Next.js app router
+SPA transitions are unbeatable in terms of speed.
+SPA's come at the cost of initial load. 
+LCP, SEO and social media performance will suffer.
+
+SSR Server 
+no interactivity gap:2.5s
+  
+SSR with data fetching removes client side wait.
+
+"use client"
+can't be async
+can't fetch data in the body
 
