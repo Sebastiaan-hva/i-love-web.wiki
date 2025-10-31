@@ -590,7 +590,7 @@ Speculation rules allow you to write a rule in json for prefetching.
 
 Eagerness settings.
 
-immediate, eager, moderate, lazy.
+immediate, eager, moderate, conservative.
 
 etsy experiment. 0 TTFB for 35P. 800ms save of LCP.
 
@@ -608,12 +608,29 @@ Logout links
 add to cart/buy links
 stale ccontent
 
+
+ Pretender until script.
+
+Origin trial in january 2026.
+
+Mobile viewport heuristics - moderate
  
+Hover equivalent for mobile. Has shipped for chrome.
+~500ms
+
+Mobile viewport heuristics - eager
+~100ms
+
+WebKit feature flag safari. Mozilla working on it.
+Shopify is using it.
+
+
+Instead of making it faster start loading it earlier.
+
+
+https://docs.google.com/presentation/d/1YZR_Oay1nzE9ujHndF-1yNkjNx2bRXy3MRNY7P5ngZA/edit?usp=drivesdk
 
 
 
-
-
-
-
+## Vinicius Dallacqua
 
