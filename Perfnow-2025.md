@@ -582,6 +582,24 @@ people don't update their libraries.
 
 <lnk rel=prefetch ... >
 
+Speculation rules API
+
+pretender pages developer chrome article
+
+Speculation rules allow you to write a rule in json for prefetching.
+
+Eagerness settings.
+
+immediate, eager, moderate, lazy.
+
+etsy experiment. 0 TTFB for 35P. 800ms save of LCP.
+
+You can even fully prerender a page for an instant page load with pre-render instead of preload.
+
+ 
+
+
+
 
 
 
