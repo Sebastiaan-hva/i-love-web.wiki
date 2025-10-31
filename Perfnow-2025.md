@@ -553,3 +553,16 @@ SSR with data fetching removes client side wait.
 can't be async
 can't fetch data in the body
 
+
+## Barry Pollard - Speculations about web performance
+Chrome DevRel, W3C web performance WG, http archive/web alamanac. @tunetheweb.
+
+loading=lazy
+works on iframe
+
+fetchpriority=high // cheatcode for LCP
+works on link attributes. should be used on preload element not just on the img.
+
+
+
+
