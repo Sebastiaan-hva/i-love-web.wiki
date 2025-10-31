@@ -637,5 +637,50 @@ https://docs.google.com/presentation/d/1YZR_Oay1nzE9ujHndF-1yNkjNx2bRXy3MRNY7P5n
 How to get data from a trace file.
 AI yap
 
+## Rich Harris - fine-grained everything 
+Svelte
+
+Frameworks without the framework article
+
+Reacts issue with overwriting the DOM. (States)
+
+React compiler v1.0
+
+What we got wrong?
+Overestimated what we could do with w compiler.
+
+Creator of solid ryan. 
+The way of creating optimal performance is fine grained reactivity.
+Svelte5
+
+Astro
+
+Rendering is a solved problem
+Data is not a solved problem
+SSR is about performance abd resilience.
+
+RSC in nextjs
+'use server'
+
+Demo showing performance gain from RSC refresh versus CSR.
+
+Demo of fetch logic only checking the needed requests.
+
+To do app ^2
+
+Underscore in Svelte prevents user from retrieving data back.
+Constraints.
+Query parameters.
+
+Component updates that rely on the same data should be reloaded simultaneously.
+
+Strict typing is important.
+
+Async svelte + remote functions.
+
+Challenges:
+Forking. svelte.dev/playground.
+
+MPA flaws. SPA can have 1 frame transitions with caching and preloading.
 
 
