@@ -499,4 +499,32 @@ Name sources using # sourceURL (also for external scripts)
 No Script entries for extensions. (privacy)
 RUM over CrUX. lcp for firefox and safari.
 
+## Michal Mocnoy - Measuring interactions and navigations
+google chrome speedmetrics. web performance timeline API. open web standard, maintian open web vitasl.
+
+2 pillars of core web vitals.
+
+able to measure contentufl paint. (with feature flags) not only the largest.
+measurable in performance timeline.
+
+Have single-page apps ruined the web? (jamstack TV)
+
+Transitional apps. switches from MPA to SPA with view transitions.
+MPA & SPA frameorks can change the routing and switch to the other.
+
+More SSR, less CSR; more efficient CSR
+partial progressive selective hydratoin
+
+Declarative partial updates proposal (new)
+
+Transitional web. 20-50% SPA's now.
+
+measure navigations.
+interaction-contentful-paint.
+
+Container timing API
+
+https://developer.chrome.com/docs/web-platform/soft-navigations-experiment?hl=nl
+
+go measure
 
