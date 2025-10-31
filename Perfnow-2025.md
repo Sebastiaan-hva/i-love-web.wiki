@@ -632,5 +632,10 @@ https://docs.google.com/presentation/d/1YZR_Oay1nzE9ujHndF-1yNkjNx2bRXy3MRNY7P5n
 
 
 
-## Vinicius Dallacqua
+## Vinicius Dallacqua - Teaching agents about performance insights.
+
+How to get data from a trace file.
+AI yap
+
+
 
