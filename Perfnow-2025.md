@@ -596,6 +596,18 @@ etsy experiment. 0 TTFB for 35P. 800ms save of LCP.
 
 You can even fully prerender a page for an instant page load with pre-render instead of preload.
 
+www.scalemates.com
+aggrives pre-render using speculation rules.
+it's meant for document loads not for SPA's. 
+
+Speculation risks:
+Server load
+CDN costs
+Client cost
+Logout links
+add to cart/buy links
+stale ccontent
+
  
 
 
