@@ -418,4 +418,85 @@ The death of the browser. (video)
 Uncompromising quality and the pursuit of delight.
 
 
+## Andy Davies - Making sense of long animation frames.
+
+we're shipping more and more javascript. the web only gets bigger.
+
+Download size doesn't translate to impact.
+
+Runtime costs are a hidden danger.
+
+long tasks = main thread task > 50ms
+We can measure long tasks with RUM.
+But we do get no detail on their cause.
+
+Lo-AF - times the time it takes for a frame to displayed to the user. 60fps ideal.
+
+Scripts execute during render phase too not just before rendering.
+Scripts can force style & layout.
+browsers sometimes perform style and layout mid-frame.
+Need a refresher on the Event Loop (In the loop, jake archibald)
+
+Paint Timing Mixin
+adds paintTime & presentationTime - Chrome canary only.
+LoAF's can occuracross the page lifecycle.
+Normally at least once before FCP.
+Often a LoAF intersecting DCL.
+deferred scripts execute as one long task right before DOM-content loaded.
+
+How do LoAFs affect visitor behaviour?
+People with faster experiences have longer sessions.
+
+Pages can generate many LoAF entries..
+
+Worst example is 21.000 long frames. in 65 min. 
+
+Query entries via PerformanceOBserver. (chrome/edge)
+Entries are only created for visible tabs.
+Did the frame handle an interaction?
+Measures a wider range of interacctions than INP, but also has less detail.
+Also works for wheel events. (zoom, scroll)
+Longest LoAF = Maximum potential input delay.
+Estimate responsivenss to user input.
+Total Blocking Duration (selfmade metric)
+What about LoAFs before FCP?
+Updated total block duration calculatoin.
+default thresholds need reviewing too.
+FPS = 1000ms/ LoAF
+
+useful data:
+how many frames were delayed and for how long?
+where did the frames spend their time?
+what was the longest time a visitor might wait for a response?
+how long was the main thread unable to respond to user input?
+what was the approximate framerate?
+
+It can help understand runtime cost.
+
+Entry for each script executions > 500ms
+
+can find out What script executed?
+
+Why dit it execute?
+
+Issue's mostly called by first party scripts (Next.js)
+May generate many entries per page.
+
+helps answer issue's. which scripts are causing what issues.
+LoAF can debug slow interactions.
+
+Use timestamps to mpa scripts to phase.
+
+Assign scripts that are left to INP phases.
+
+Challenges:
+source not always visible.
+wrapper can mess with things.
+attribution issues
+
+Name sources using # sourceURL (also for external scripts)
+
+No Script entries for extensions. (privacy)
+RUM over CrUX. lcp for firefox and safari.
+
 
