@@ -563,6 +563,27 @@ works on iframe
 fetchpriority=high // cheatcode for LCP
 works on link attributes. should be used on preload element not just on the img.
 
+JS await scheduler.yield()
+
+helps interacting to next paint.
+
+await globalThis.scheduler?.yield?.()
+
+"simple to use, progressive enhancement, built in APIs are the best!" - barry pollard
+
+The extensible web manifesto. how to implement web platform features.
+
+web developers iterate before they get standardized.
+Virtuous cycle.
+
+web-vitals.js library.
+
+people don't update their libraries.
+
+<lnk rel=prefetch ... >
+
+
+
 
 
 
